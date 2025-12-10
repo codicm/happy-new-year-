@@ -1,0 +1,92 @@
+[
+    {
+        "label": "RandomNoise",
+        "importPath": "asciimatics.effects",
+        "description": "asciimatics.effects",
+        "isExtraImport": true,
+        "detail": "asciimatics.effects",
+        "documentation": {}
+    },
+    {
+        "label": "FigletText",
+        "importPath": "asciimatics.renderers",
+        "description": "asciimatics.renderers",
+        "isExtraImport": true,
+        "detail": "asciimatics.renderers",
+        "documentation": {}
+    },
+    {
+        "label": "Rainbow",
+        "importPath": "asciimatics.renderers",
+        "description": "asciimatics.renderers",
+        "isExtraImport": true,
+        "detail": "asciimatics.renderers",
+        "documentation": {}
+    },
+    {
+        "label": "StaticRenderer",
+        "importPath": "asciimatics.renderers",
+        "description": "asciimatics.renderers",
+        "isExtraImport": true,
+        "detail": "asciimatics.renderers",
+        "documentation": {}
+    },
+    {
+        "label": "Scene",
+        "importPath": "asciimatics.scene",
+        "description": "asciimatics.scene",
+        "isExtraImport": true,
+        "detail": "asciimatics.scene",
+        "documentation": {}
+    },
+    {
+        "label": "Screen",
+        "importPath": "asciimatics.screen",
+        "description": "asciimatics.screen",
+        "isExtraImport": true,
+        "detail": "asciimatics.screen",
+        "documentation": {}
+    },
+    {
+        "label": "ResizeScreenError",
+        "importPath": "asciimatics.exceptions",
+        "description": "asciimatics.exceptions",
+        "isExtraImport": true,
+        "detail": "asciimatics.exceptions",
+        "documentation": {}
+    },
+    {
+        "label": "sys",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "sys",
+        "description": "sys",
+        "detail": "sys",
+        "documentation": {}
+    },
+    {
+        "label": "argv",
+        "importPath": "sys",
+        "description": "sys",
+        "isExtraImport": true,
+        "detail": "sys",
+        "documentation": {}
+    },
+    {
+        "label": "sleep",
+        "importPath": "time",
+        "description": "time",
+        "isExtraImport": true,
+        "detail": "time",
+        "documentation": {}
+    },
+    {
+        "label": "demo",
+        "kind": 2,
+        "importPath": "animate",
+        "description": "animate",
+        "peekOfCode": "def demo(screen):\n    effects = [\n        RandomNoise(screen,\n                    # signal=FigletText(\"HAPPY NEW YEAR\\n\"+argv[1]), )\n                    # signal=StaticRenderer(screen,\n                    #                FigletText(\"HAPPY NEW YEAR\\n     \"+argv[1])))\n                    signal=Rainbow(screen,\n                                   FigletText(\"Sandra wishes you\\n a Merry Christmas\\n and a\\n Happy  New  Year\\n\"+argv[1])))\n    ]\n    screen.play([Scene(effects, -1)], stop_on_resize=True)",
+        "detail": "animate",
+        "documentation": {}
+    }
+]
